@@ -504,9 +504,9 @@
     function init() {
       window.addEventListener('keydown', (e) => {
         keys[e.key] = true;
-        if (e.key === ' ' && !wrench.isSwinging && gameActive) {
-          swingWrench();
-        }
+        if ((e.key === ' ' || e.key === 'ArrowDown') && !wrench.isSwinging && gameActive) {
+      swingWrench();
+    }
         if (e.key === 'ArrowUp' && gameActive) {
           if (!isJumping && !onRoof) {
             isJumping = true;
@@ -1182,4 +1182,3 @@
   </script>
 </body>
 </html>
-
