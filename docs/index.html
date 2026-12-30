@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1428">
+<meta name="description" content="Play the original Wrench Guy and Wrench Guy 2. He likes hitting people with wrenches. Anyone. He’s very dangerous.">
+<title>Wrench Guy &amp; Wrench Guy 2</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Bangers;src:url("./wrench-guy-2/assets/fonts/Bangers-Regular.ttf") format("truetype");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#0a1428;isolation:isolate}
+body::before,body::after{content:"";position:fixed;pointer-events:none;z-index:-1}
+body::before{inset:-30px;background:url("./comic.jpeg") center 30%/cover no-repeat;filter:blur(15px) saturate(1.25)}
+body::after{inset:0;background:radial-gradient(circle,#030d1e60 1px,transparent 1.5px) 0 0/5px 5px,linear-gradient(180deg,#08193285,#041227a8 68%,#070e21dc)}
+main{width:100%;min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;
+  grid-template-areas:"comic comic" "one two";grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(16px,3svh,30px) clamp(12px,3vw,24px);padding:12px max(4vw,env(safe-area-inset-left)) max(20px,env(safe-area-inset-bottom))}
+img{grid-area:comic;display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 130px);max-height:max(160px,calc(100svh - 138px));box-shadow:0 0 0 3px #050913,0 14px 45px #0007}
+a{--ink:#07111e;--face:#ffdb3d;--under:#ef9510;grid-area:one;justify-self:end;
+  width:min(100%,350px);background:var(--face);color:var(--ink);display:flex;
+  font:400 clamp(17px,5vw,38px)/1 Bangers,Impact,"Arial Narrow",sans-serif;letter-spacing:.025em;
+  gap:.33em;align-items:center;justify-content:center;white-space:nowrap;text-decoration:none;
+  padding:.46em .28em .5em;min-height:52px;border:clamp(3px,.11em,5px) solid var(--ink);
+  transform:skewX(-7deg) rotate(-2deg);border-radius:4px;
+  box-shadow:inset 0 .09em #ffffff70,inset 0 -.14em var(--under),.1em .13em var(--ink),.1em .13em 0 2px #fffde7;
+  transition:translate .12s,filter .12s}
+a+a{grid-area:two;justify-self:start;--face:#ec3936;--under:#aa1726;color:#fffdf4;text-shadow:.05em .06em var(--ink);transform:skewX(-7deg) rotate(2deg)}
+a::before{content:"";display:inline-block;border-left:.55em solid currentColor;border-top:.34em solid transparent;border-bottom:.34em solid transparent;transform:skewX(7deg)}
+a:focus-visible{outline:4px solid #70eeff;outline-offset:10px}
+@media(hover:hover){a:hover{translate:0 -5px;filter:brightness(1.1)}}
+a:active{translate:2px 3px}
+@media(min-aspect-ratio: 5/4) and (min-width:640px), (min-aspect-ratio: 3/2) and (min-width:480px){
+  main{grid-template-areas:"one comic two";grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:0;padding:0}
+  img{max-height:100vh;max-height:100svh;max-width:57vw}
+  a,a+a{justify-self:center;width:min(84%,400px);font-size:clamp(13px,min(calc((100vw - min(78.88svh,57vw)) * .055),5.3svh),52px)}
+}
+@media(prefers-reduced-motion:reduce){a{transition:none}}
+</style>
+</head>
+<body>
+<main aria-label="Choose a game">
+  <img src="./comic.jpeg" width="1206" height="1529" fetchpriority="high" alt="A caped man walks down a city street carrying a giant wrench. Wrench guy. He likes hitting people with wrenches. Anyone. He's very dangerous. (We don't know what to do. He's harder to stop than he looks.)">
+  <a href="./wrench-guy/index.html" aria-label="Play Wrench Guy">Wrench Guy</a>
+  <a href="./wrench-guy-2/index.html" aria-label="Play Wrench Guy 2" title="Keyboard and mouse">Wrench Guy 2</a>
+</main>
+</body>
+</html>
