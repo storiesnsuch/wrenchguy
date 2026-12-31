@@ -40,6 +40,6 @@ if(location.protocol==="file:") {
 } else startGame();
 function startGame(){
   statusPanel.textContent="Tightening bolts…";
-  import("./main.js").catch(()=>explain("The game couldn’t load. Reload the page to try again."));
+  import("./main.js?v=37c96481ae1f").catch(()=>explain("The game couldn’t load. Reload the page to try again."));
 }
 </script></body></html>

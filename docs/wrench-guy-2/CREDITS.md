@@ -7,7 +7,8 @@ Character building and costumes, wrench, cars, buildings, signs, animation, shad
 Body shape, faces, skin, eyes, teeth, hair and some of the clothing start from the [MakeHuman](http://www.makehumancommunity.org) community's base mesh and system assets, public domain (CC0 1.0, `licenses/MakeHuman-assets.md`). They were reshaped, re-posed, recoloured and dressed for this game with our own tools. No MakeHuman program code is used.
 
 **Surface textures** (blended into `public/assets/detail.png`)
-[ambientCG](https://ambientcg.com): Bricks059, Bricks076C, Concrete034, Asphalt012, PavingStones070. Public domain (CC0 1.0).
+Road and pavement: [ambientCG](https://ambientcg.com) Asphalt012, PavingStones070. Public domain (CC0 1.0).
+Brick, stone, concrete and sheet metal: drawn for this game by `tools/drawn.py`.
 
 **Fonts** (SIL Open Font License 1.1, full texts in `licenses/`)
 Anton, Bangers, Old Standard TT Bold, Playfair Display, UnifrakturCook Bold. From Google Fonts.
