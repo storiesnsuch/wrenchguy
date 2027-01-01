@@ -159,43 +159,122 @@ const files = {"assets/activist.bin":[0,0,1976768],
 "assets/audio/yelp3.mp3":[9,2863075,2873724],
 "assets/audio/yelp4.mp3":[9,2873724,2882544],
 "assets/audio/yelp5.mp3":[9,2882544,2897216],
-"assets/audio/zip.mp3":[9,2897216,2899819]};
-const packs = [["assets/models-1-fdc96f20.bin", 8696176, true], ["assets/models-2-e9890f17.bin", 8464188, true], ["assets/models-3-a30ab906.bin", 8585692, true], ["assets/models-4-d23b16a9.bin", 7995640, true], ["assets/models-5-50a2528e.bin", 8143472, true], ["assets/models-6-25adff4f.bin", 7885312, true], ["assets/models-7-e09d4bfb.bin", 7254680, true], ["assets/textures-1-96ef530c.bin", 4617376, false], ["assets/textures-2-e45986a5.bin", 5159604, false], ["assets/sounds-1-9080f62c.bin", 2899819, false]];
-
-// Each asset pack is downloaded once. The game receives ordinary Responses.
+"assets/audio/zip.mp3":[9,2897216,2899819],
+"assets/limoF.bin":[10,0,1811576],
+"assets/limoR.bin":[10,1811576,3409896],
+"assets/audit1.bin":[11,0,1934856],
+"assets/audit1_lod.bin":[11,1934856,2072036],
+"assets/audit2.bin":[11,2072036,4097504],
+"assets/audit2_lod.bin":[11,4097504,4246864],
+"assets/bear.bin":[11,4246864,6029780],
+"assets/bear_lod.bin":[11,6029780,6164908],
+"assets/bell.bin":[11,6164908,6467564],
+"assets/boy1.bin":[11,6467564,8277096],
+"assets/boy1_lod.bin":[11,8277096,8437236],
+"assets/boy2.bin":[12,0,2129744],
+"assets/boy2_lod.bin":[12,2129744,2310648],
+"assets/bull.bin":[12,2310648,4254040],
+"assets/bull_lod.bin":[12,4254040,4390200],
+"assets/ceo.bin":[12,4390200,6047576],
+"assets/chute.bin":[12,6047576,6611380],
+"assets/crypto.bin":[12,6611380,8500956],
+"assets/crypto_lod.bin":[12,8500956,8692708],
+"assets/exec1.bin":[13,0,1514916],
+"assets/exec1_lod.bin":[13,1514916,1654460],
+"assets/exec2.bin":[13,1654460,2982980],
+"assets/exec2_lod.bin":[13,2982980,3141272],
+"assets/guard.bin":[13,3141272,5373364],
+"assets/guard_lod.bin":[13,5373364,5527888],
+"assets/hr1.bin":[13,5527888,7308220],
+"assets/hr1_lod.bin":[13,7308220,7442068],
+"assets/hr2.bin":[14,0,2108152],
+"assets/hr2_lod.bin":[14,2108152,2270476],
+"assets/intern.bin":[14,2270476,4133204],
+"assets/intern_lod.bin":[14,4133204,4263788],
+"assets/nut.bin":[14,4263788,4879960],
+"assets/piggy.bin":[14,4879960,6614700],
+"assets/piggy_lod.bin":[14,6614700,6773928],
+"assets/rat.bin":[14,6773928,7598248],
+"assets/statue.bin":[14,7598248,9189544],
+"assets/statue_lod.bin":[14,9189544,9335616],
+"assets/vest1.bin":[15,0,1594968],
+"assets/vest1_lod.bin":[15,1594968,1723164],
+"assets/vest2.bin":[15,1723164,3469836],
+"assets/vest2_lod.bin":[15,3469836,3599916],
+"assets/audit1.webp":[16,0,260126],
+"assets/audit1_n.webp":[16,260126,313494],
+"assets/audit2.webp":[16,313494,669018],
+"assets/audit2_n.webp":[16,669018,720320],
+"assets/bear.webp":[16,720320,866902],
+"assets/bear_n.webp":[16,866902,905536],
+"assets/boy1.webp":[16,905536,1721940],
+"assets/boy1_n.webp":[16,1721940,1860962],
+"assets/boy2.webp":[16,1860962,2598098],
+"assets/boy2_n.webp":[16,2598098,2714280],
+"assets/bull.webp":[16,2714280,2863806],
+"assets/bull_n.webp":[16,2863806,2902440],
+"assets/ceo.webp":[16,2902440,3450934],
+"assets/ceo_n.webp":[16,3450934,3552418],
+"assets/crypto.webp":[16,3552418,4083712],
+"assets/crypto_n.webp":[16,4083712,4154594],
+"assets/exec1.webp":[16,4154594,4423338],
+"assets/exec1_n.webp":[16,4423338,4467844],
+"assets/exec2.webp":[16,4467844,4653624],
+"assets/exec2_n.webp":[16,4653624,4692214],
+"assets/guard.webp":[17,0,589796],
+"assets/guard_n.webp":[17,589796,706406],
+"assets/hr1.webp":[17,706406,1097522],
+"assets/hr1_n.webp":[17,1097522,1182808],
+"assets/hr2.webp":[17,1182808,1535790],
+"assets/hr2_n.webp":[17,1535790,1577730],
+"assets/intern.webp":[17,1577730,2167380],
+"assets/intern_n.webp":[17,2167380,2282206],
+"assets/piggy.webp":[17,2282206,2415906],
+"assets/piggy_n.webp":[17,2415906,2441592],
+"assets/statue.webp":[17,2441592,2796038],
+"assets/statue_n.webp":[17,2796038,2869958],
+"assets/vest1.webp":[17,2869958,3239444],
+"assets/vest1_n.webp":[17,3239444,3308068],
+"assets/vest2.webp":[17,3308068,3554106],
+"assets/vest2_n.webp":[17,3554106,3603598]};
+const packs = [["assets/models-1-fdc96f20.bin",8696176,true],["assets/models-2-e9890f17.bin",8464188,true],["assets/models-3-a30ab906.bin",8585692,true],["assets/models-4-d23b16a9.bin",7995640,true],["assets/models-5-50a2528e.bin",8143472,true],["assets/models-6-25adff4f.bin",7885312,true],["assets/models-7-e09d4bfb.bin",7254680,true],["assets/textures-1-96ef530c.bin",4617376,false],["assets/textures-2-e45986a5.bin",5159604,false],["assets/sounds-1-9080f62c.bin",2899819,false],["assets/limousine-1-7369fe1b2ff7.bin",3409896,true],["assets/financial-models-1-0ed8160ebdc8.bin",8437236,true],["assets/financial-models-2-6b1cd7446a3d.bin",8692708,true],["assets/financial-models-3-99a58e138021.bin",7442068,true],["assets/financial-models-4-6635f0afac21.bin",9335616,true],["assets/financial-models-5-aa5c2a5c1b71.bin",3599916,true],["assets/financial-textures-1-184ee22b4d59.bin",4692214,false],["assets/financial-textures-2-01e7763e55cd.bin",3603598,false]];
+const startupCount = 11;
+const detailVersion = "31284db0dea8";
+// Fetch each packed file once per loading screen. Keep the second district on demand.
 const loading = new Map();
-let completed = 0;
+const panel = document.querySelector('#load');
+const direct = new URLSearchParams(location.search).get('lv') === 'money';
+let first = true, completed = 0;
+const observer = new MutationObserver(() => {
+  if (panel.classList.contains('off')) {
+    loading.clear();
+    first = false;
+    completed = 0;
+  }
+});
+observer.observe(panel,{attributes:true,attributeFilter:['class']});
 async function openPack(i) {
-  const [path,size,zipped] = packs[i];
-  const response = await fetch(path);
-  if (!response.ok) throw new Error("Couldn't load " + path);
-  let data;
-  if (zipped) {
-    if (typeof DecompressionStream === "undefined") throw new Error("Please use a current desktop browser.");
-    const stream = response.body.pipeThrough(new DecompressionStream("gzip"));
-    data = await new Response(stream).blob();
-  } else data = await response.blob();
-  if (data.size !== size) throw new Error("Incomplete download. Reload to try again.");
-  const status = document.querySelector("#load");
+  const [url,size,gz] = packs[i];
+  const response = await fetch(url);
+  if (!response.ok) throw Error('Missing game file ' + url);
+  if (gz && typeof DecompressionStream === 'undefined') throw Error('Please use a current desktop browser.');
+  const blob = gz ? await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).blob() : await response.blob();
+  if (blob.size !== size) throw Error('Incomplete download. Reload to try again.');
+  const target = first ? (direct ? packs.length : startupCount) : packs.length - startupCount;
   completed++;
-  if (status && !status.classList.contains('off') && status.textContent.startsWith("Tightening bolts"))
-    status.textContent = completed === packs.length ? "Building the city…" : "Tightening bolts… " + completed + " / " + packs.length;
-  return data;
+  if (!panel.classList.contains('off') && /^(Tightening bolts|Loosening change|Building the city)/.test(panel.textContent)) {
+    const line = first && !direct ? 'Tightening bolts… ' : 'Loosening change… ';
+    panel.textContent = completed >= target ? 'Building the city…' : line + completed + ' / ' + target;
+  }
+  return blob;
 }
 export async function asset(path) {
+  if (path === 'assets/detail.png') return fetch(path + '?v=' + detailVersion);
   const entry = files[path];
   if (!entry) return fetch(path);
   const [i,start,end] = entry;
-  if (!loading.has(i)) loading.set(i, openPack(i));
-  const data = await loading.get(i);
-  const type = path.endsWith(".webp") ? "image/webp" : path.endsWith(".mp3") ? "audio/mpeg" : "application/octet-stream";
-  return new Response(data.slice(start,end,type));
-}
-// By the time the title appears the game holds its own copies.
-if (typeof window !== 'undefined') {
-  const panel = document.querySelector('#load');
-  const watch = new MutationObserver(() => {
-    if (panel.classList.contains('off')) { loading.clear(); watch.disconnect(); }
-  });
-  watch.observe(panel, { attributes:true, attributeFilter:['class'] });
+  if (!loading.has(i)) loading.set(i,openPack(i));
+  const blob = await loading.get(i);
+  const type = path.endsWith('.webp') ? 'image/webp' : path.endsWith('.mp3') ? 'audio/mpeg' : 'application/octet-stream';
+  return new Response(blob.slice(start,end,type));
 }
